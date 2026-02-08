@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio | Kiandra</title>
+
+    <!-- Google Font Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="neon-on">
+
+    <!-- BACKGROUND -->
+    <div class="bubble-bg">
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+    </div>
+
+    <!-- CURSOR GLOW -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- HEADER -->
+    <header class="glass">
+        <div class="logo-pill">Kiandra</div>
+
+        <!-- NAV DESKTOP -->
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#certificates">Sertifikat</a>
+            <a href="#contact">Kontak</a>
+        </nav>
+
+        <!-- HAMBURGER MOBILE -->
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu glass" id="mobileMenu">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certificates">Sertifikat</a>
+        <a href="#contact">Kontak</a>
+    </div>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <img class="profile-pic" src="/img/me/Kiandra_linkind.png" alt="Foto Kiandra">
+        <h2>Halo, Saya <span>Kiandra</span></h2>
+        <p>
+            Halo! Saya Kiandra Gagah Satria Utama, biasa dipanggil Kiandra. Saya seorang UI/UX Designer dan Frontend
+            Developer yang fokus pada desain
+            yang clean, modern, dan user-friendly. Saya terbiasa menggunakan Figma dan Visual Studio Code untuk
+            membangun tampilan website dan UI/UX yang menarik.
+        </p>
+        <a href="#projects" class="btn">Lihat Project Saya</a>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <h3>About Me</h3>
+        <div class="about-grid">
+            <div class="about-photo">
+                <img src="/img/me/kiadra_hirohito.png" alt="Foto About">
+            </div>
+            <div class="about-text glass">
+                Saya Kiandra, pelajar Smk Telkom Puworkerto yang memiliki minat besar di bidang teknologi terutama Web
+                Development dan UI/UX.
+                Saya suka membangun tampilan website maupun UI/UX yang modern, clean, responsive, dan memiliki desain UI
+                yang unik.
+                <br><br>
+                Saya mampu bekerja dalam tim maupun individu, cepat beradaptasi dengan kebutuhan project,
+                dan siap belajar teknologi baru untuk berkembang menjadi developer profesional.
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+        <h3>Skills Statistics</h3>
+        <div class="skills-stats">
+
+            <div class="skill-box glass">
+                <div class="skill-top">
+                    <h4>HTML5, CSS3, JS</h4><span>80%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" data-progress="80"></div>
+                </div>
+            </div>
+
+            <div class="skill-box glass">
+                <div class="skill-top">
+                    <h4>UI/UX</h4><span>85%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" data-progress="85"></div>
+                </div>
+            </div>
+
+            <div class="skill-box glass">
+                <div class="skill-top">
+                    <h4>C#</h4><span>70%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" data-progress="75"></div>
+                </div>
+            </div>
+
+            <div class="skill-box glass">
+                <div class="skill-top">
+                    <h4>Python</h4><span>30%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" data-progress="30"></div>
+                </div>
+            </div>
+
+            <div class="skill-box glass">
+                <div class="skill-top">
+                    <h4>Visual Studio Code</h4><span>100%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" data-progress="100"></div>
+                </div>
+            </div>
+
+            <div class="skill-box glass">
+                <div class="skill-top">
+                    <h4>GitHub, Figma</h4><span>85%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" data-progress="60"></div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+        <h3>Projects</h3>
+        <div class="projects">
+
+            <div class="project-card glass">
+                <img src="/img/project/kelas.png" alt="Project 1">
+                <div class="project-content">
+                    <h4>Website Kelas XPPLG1</h4>
+                    <p>Website kelas, anggota kelas, galeri, dan informasi sekolah.</p>
+
+                    <div class="project-links">
+                        <a href="https://github.com/KiandrAHD/XPPLG-1-VERSI-1-" target="_blank" title="GitHub">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+
+                        <a href="https://xpplg-1-versi-1.vercel.app/" _blank" title="Website">
+                            <i class="fa-solid fa-globe"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card glass">
+                <img src="/img/project/tictactoc.png" alt="Project 2">
+                <div class="project-content">
+                    <h4>Tic Tac Toe</h4>
+                    <p>Sebuah project game Tic Tac Toe berbasis HTML, CSS dan JavaScript.</p>
+
+                    <div class="project-links">
+                        <a href="https://github.com/KiandrAHD/Tic-Tac-Toe-" target="_blank" title="GitHub">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card glass">
+                <img src="/img/project/musicplayer.png" alt="Project 3">
+                <div class="project-content">
+                    <h4>Music-Player</h4>
+                    <p>Sebuah project untuk mendengarkan musik secara offline.</p>
+
+                    <div class="project-links">
+                        <a href="https://github.com/KiandrAHD/Music-Player-One" target="_blank" title="GitHub">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card glass">
+                <img src="/img/project/website3.png" alt="Project 4">
+                <div class="project-content">
+                    <h4>Website 3 Fitur</h4>
+                    <p>Sebuah project dimana terdapat Kalkulator, Tic-Tac-Toe- dan Caesar Cipher.</p>
+
+                    <div class="project-links">
+                        <a href="https://github.com/KiandrAHD/-Website-Interaktif-dengan-Fitur-Interactive-Website-with-Features"
+                            target="_blank" title="GitHub">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card glass">
+                <img src="/img/project/Sekolah Kita2.jpg" alt="Project 5">
+                <div class="project-content">
+                    <h4>SekolahKita</h4>
+                    <p>Sebuah project UI/UX dimana ini adalah sebuah desain APP yang bisa digunakan oleh Murid, Guru, WaliMurid dan APP
+                        yang mempunyai fungsi manajamen nilai, absensi dan lainya.
+                    </p>
+
+            <div class="project-links">
+                        <a href="https://www.figma.com/design/LXW3L0VMmNRYklqaP1l9zR/Sekolah-Kita?node-id=0-1&t=lFjiDtLPKDSJRO8P-1" target="_blank" title="Figma">
+                            <i class="fa-brands fa-figma"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card glass">
+                <img src="/img/project/HealthCase.png" alt="Project 5">
+                <div class="project-content">
+                    <h4>HealthCase</h4>
+                    <p>
+                        Sebuah project UI/UX dimana ini adalah sebuah desain UI/UX Website bertema Kesehatan dengan berbagai fitur yang menarik.
+                    </p>
+
+            <div class="project-links">
+                        <a href="https://www.figma.com/design/gaKLrd4lKh4YYa9ms0nIT8/Healthease?node-id=0-1&t=iFMovPPOvBdy91mR-1" target="_blank" title="Figma">
+                            <i class="fa-brands fa-figma"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <h3>Kontak</h3>
+        <div class="contact-links">
+
+            <div class="contact-card glass">
+                <div>
+                    <h4>Email</h4>
+                    <p>kiandragagah</p>
+                    <p>satriautama@gmail.com</p>
+                </div>
+                <a href="mailto:kiandragagahsatriautama@gmail.com">Kirim</a>
+            </div>
+
+            <div class="contact-card glass">
+                <div>
+                    <h4>LinkedIn</h4>
+                    <p>linkedin.com/in/kiandra</p>
+                </div>
+                <a href="https://www.linkedin.com/in/kiandra-gagah-satria-utama-1b24093ab " target="_blank">Buka</a>
+            </div>
+
+            <div class="contact-card glass">
+                <div>
+                    <h4>GitHub</h4>
+                    <p>github.com/KiandrAHD</p>
+                </div>
+                <a href="https://github.com/KiandrAHD" target="_blank">Buka</a>
+            </div>
+
+            <div class="contact-card glass">
+                <div>
+                    <h4>Instagram</h4>
+                    <p>@kian_drahd</p>
+                </div>
+                <a href="https://www.instagram.com/kian_drahd?igsh=dWw0ZXlsOW9oc3Zh" target="_blank">Buka</a>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        © 2026 Kiandra Portfolio | VisionOS Liquid Glass UI ✨
+    </footer>
+
+    <!-- SETTINGS -->
+    <button class="gear-btn" id="gearBtn">⚙</button>
+
+    <div class="settings-panel glass" id="settingsPanel">
+        <h4 style="margin-bottom: 12px; color: var(--primary); font-weight: 700;">Pengaturan</h4>
+
+        <div class="toggle">
+            <span>Light Mode</span>
+            <label class="switch">
+                <input type="checkbox" id="themeToggle">
+                <span class="slider"></span>
+            </label>
+        </div>
+
+        <div class="toggle">
+            <span>Neon Glow</span>
+            <label class="switch">
+                <input type="checkbox" id="neonToggle" checked>
+                <span class="slider"></span>
+            </label>
+        </div>
+
+        <p style="font-size: 12px; color: var(--muted);">
+            ⚠ Light Mode dan Neon Glow tidak bisa aktif bersamaan.
+        </p>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
